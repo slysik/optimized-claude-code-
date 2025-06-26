@@ -1,4 +1,4 @@
-# .zshrc version. Modified by me w/ Claude Sonnet 4
+# .zshrc version. Modified by me w/ Claude 4 Sonnet
 ccv() {
   local env_vars=(
     "ENABLE_BACKGROUND_TASKS=true"
